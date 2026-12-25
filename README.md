@@ -99,8 +99,8 @@ Response contains `workload`, `recommendation`, `costs` (compute/storage/transfe
 - Live demo: https://cloud-wise-hackathon-2026.vercel.app
 - Backend health: https://cloud-wise-hackathon-2026.vercel.app/health (HTTP 200 verified; includes roll number, problem and deployment commit)
 - GitHub: https://github.com/rajneeshchaurasia47-ctrl/CloudWise-Hackathon-2026
-- Demo video: to be added after the student records the required 2–3 minute demonstration
-- Architecture diagram: `docs/CloudWise_Architecture.png`
+- [Demo video (2:38, Google Drive)](https://drive.google.com/file/d/1desVsO21dpBoqAekyD5yeo3DdJzl_KU8/view?usp=sharing)
+- [Architecture diagram (PNG)](docs/CloudWise_Architecture.png)
 
 ## 8. Declaration
 AI assistance: ChatGPT helped draft the source code, tests, architecture and documentation. The student must personally review the work, test it on the deployed platform, make any required personal variant changes, and understand every file before submitting the individual-work declaration. No fabricated commit history, cloud deployment, or proof of zero cost is claimed here.
