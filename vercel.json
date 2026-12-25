@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/health",
+      "destination": "/api/health"
+    },
+    {
+      "source": "/scenario/:id",
+      "destination": "/"
+    }
+  ],
+  "outputDirectory": "public"
+}

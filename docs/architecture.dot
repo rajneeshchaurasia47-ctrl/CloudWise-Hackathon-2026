@@ -1,0 +1,19 @@
+digraph CloudWise {
+  graph [rankdir=TB, bgcolor="#ffffff", pad=0.35, nodesep=0.4, ranksep=0.62, fontname="DejaVu Sans", label="CloudWise  |  Proposed cloud architecture\nABES Cloud Hackathon 2026 · Problem 2", labelloc=t, fontsize=23, fontcolor="#15394b", dpi=160];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#b7c9d2", fillcolor="#f4f8fa", fontcolor="#173b4a", margin="0.25,0.16"];
+  edge [color="#456e80", fontname="DejaVu Sans", fontsize=10, fontcolor="#385665", arrowsize=0.8, penwidth=1.5];
+  user [label="Student / Evaluator\nResponsive browser UI", fillcolor="#e8f6f1", color="#89c8b8"];
+  subgraph cluster_vercel {
+    label="VERCEL HOBBY  ·  managed PaaS / serverless"; labelloc=b; color="#8da8b8"; style="rounded"; fontname="DejaVu Sans"; fontsize=14; fontcolor="#315d72"; margin=18;
+    web [label="Static frontend\nHTML · CSS · JavaScript\n/ · /scenario/{id}"];
+    api [label="Stateless Node.js API functions\nPOST /api/estimate · GET /health\nPOST / GET /api/scenarios"];
+    core [label="Calculation engine\nABES rates · recommendations\n24-hour elasticity · mixed plan", fillcolor="#e8f6f1", color="#89c8b8"];
+    web -> api [label="HTTPS / JSON"];
+    api -> core [label="validate and calculate"];
+  }
+  db [label="NEON POSTGRES · managed database (PaaS)\nscenarios: UUID · JSONB · timestamp\nDATABASE_URL stored on server only", fillcolor="#e8f6f1", color="#89c8b8"];
+  source [label="GITHUB · public source repository (SaaS)\nGit commit → Vercel build/deploy\nCommit SHA exposed by /health"];
+  user -> web [label="HTTPS"];
+  api -> db [label="TLS / parameterized SQL", dir=both];
+  source -> web [label="Git-based deploy", style=dashed];
+}
