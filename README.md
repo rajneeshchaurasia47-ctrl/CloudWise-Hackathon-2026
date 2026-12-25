@@ -40,7 +40,7 @@ Costs use the ideal demand curve for on-demand and PaaS; the separate reactive s
 - **Data privacy:** this is a public demo. Saved names and workloads are publicly accessible through the scenario list and link; use fictional data only. There is no authentication or secret user data.
 
 ## 4. Proof of zero cost
-Intended services: Vercel Hobby, Neon Free, GitHub Free. No real ABES Cloud resources are purchased. **Deployment and account setup are pending until the student connects these services.** Confirm the actual free tiers and that no card or paid plan was entered before submission; do not claim proof until verified.
+The deployed app uses Vercel Hobby and Neon Free (AWS Singapore), with source hosted in a public GitHub repository. No real ABES Cloud resources are provisioned; the costs shown in the estimator are fictional. Vercel showed a successful production deployment and the Neon project is on the free plan. The student must confirm that no card or paid plan was entered and attach screenshots of the account plans as zero-cost evidence.
 
 ## 5. Scaling to 800 users
 Static assets are distributed through Vercel's edge network. The estimate endpoint is stateless and uses only 24 hourly values and bounded loops, so the platform can run additional function instances for simultaneous requests. A sudden 800-user spike first risks function concurrency/free-tier limits or Neon connection/compute capacity, particularly when saving and comparing many scenarios. Reusing Neon HTTP connections and enabling pooled connection strings reduces pressure. Add request rate limits, caching for repeated read queries, pagination, monitoring, and quota alerts in production. If free limits are reached, the demo may pause; this project must not upgrade to a paid plan.
@@ -96,11 +96,10 @@ Response contains `workload`, `recommendation`, `costs` (compute/storage/transfe
 - `server.js`: development server.
 
 ## 7. Important links
-Update these links **after real deployment and verification**.
-- Live demo: pending
-- Backend health: pending
+- Live demo: https://cloud-wise-hackathon-2026.vercel.app
+- Backend health: https://cloud-wise-hackathon-2026.vercel.app/health (HTTP 200 verified; includes roll number, problem and deployment commit)
 - GitHub: https://github.com/rajneeshchaurasia47-ctrl/CloudWise-Hackathon-2026
-- Demo video: pending
+- Demo video: to be added after the student records the required 2–3 minute demonstration
 - Architecture diagram: `docs/CloudWise_Architecture.png`
 
 ## 8. Declaration
